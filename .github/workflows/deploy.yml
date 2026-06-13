@@ -35,7 +35,7 @@ jobs:
       - name: Push image
         run: |
           docker push \
-          743808480480.dkr.ecr.us-east-1.amazonaws.com/mundial-app:latest
+          307536944346.dkr.ecr.us-east-1.amazonaws.com/ing-devops-1:latest
 
       - name: Deploy EKS
         run: echo "Configurar kubectl y actualizar deployment"
